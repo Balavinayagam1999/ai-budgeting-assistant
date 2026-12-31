@@ -1,0 +1,13 @@
+gradio
+pandas
+numpy
+joblib
+# src/finance_model.joblib was saved with scikit-learn 1.8.0
+scikit-learn==1.8.0
+xgboost
+imbalanced-learn
+# imported by src/XGRegression.py
+matplotlib
+seaborn
+# only needed for src/neural_net.py, which the app doesn't use
+# torch
