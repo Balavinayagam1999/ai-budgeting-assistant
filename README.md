@@ -7,7 +7,7 @@ A small web app that takes your monthly income, debt-to-income ratio and spendin
 - **how much to cut** in each category
 - your **projected savings** for the month and over 12 months
 
-I worked on this as a group project for CMPT 310. It is written in Python, with XGBoost and scikit-learn models behind a Gradio interface.
+We built this as our group project for CMPT 310. It is written in Python, with XGBoost and scikit-learn models behind a Gradio interface.
 
 ## How it works
 
@@ -24,7 +24,7 @@ I worked on this as a group project for CMPT 310. It is written in Python, with 
 
 **Savings.** The regressor predicts monthly savings from income and total expenses, and the app multiplies that by 12.
 
-I first planned to use a neural network, but XGBoost worked better on this kind of tabular data. The network is still in `src/neural_net.py`, and the app doesn't use it.
+We first planned to use a neural network, but XGBoost worked better on this kind of tabular data. The network is still in `src/neural_net.py`, and the app doesn't use it.
 
 ## Run it
 
